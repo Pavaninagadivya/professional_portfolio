@@ -6,7 +6,7 @@ This portfolio showcases my skills, projects, certifications, and contact inform
 
 ## 🚀 Live Website
 
-🔗 https://pavaninagadivya.github.io/my_portfolio/
+🔗 https://pavaninagadivya.github.io/professional_portfolio/
 
 ## 👩‍💻 About Me
 
